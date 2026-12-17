@@ -31,7 +31,7 @@ public class MainScreen extends Screen {
 	private ButtonWidget resetButton;
 
 	public MainScreen(Screen parent) {
-		super(Text.literal("Sound Mixer"));
+		super(Text.literal("Customizable Sounds"));
 		this.parent = parent;
 	}
 

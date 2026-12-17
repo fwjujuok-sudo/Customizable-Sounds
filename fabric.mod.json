@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "soundmixer",
   "version": "${version}",
-  "name": "Sound Mixer",
+  "name": "Customizable Sounds",
   "description": "Turn down or mute any sound in the game: mining, footsteps, explosions, mobs and more. Press J to open the menu.",
   "authors": ["Nexus Studios"],
   "license": "MIT",
