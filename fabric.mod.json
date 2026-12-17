@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "soundmixer",
+  "version": "${version}",
+  "name": "Sound Mixer",
+  "description": "Turn down or mute any sound in the game: mining, footsteps, explosions, mobs and more. Press J to open the menu.",
+  "authors": ["Nexus Studios"],
+  "license": "MIT",
+  "icon": "assets/soundmixer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.soundmixer.SoundMixerClient"]
+  },
+  "mixins": ["soundmixer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
